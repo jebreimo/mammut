@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "mammut",
+  "version": "0.61.0",
+  "description": "FFT-based experimental audio processing",
+  "builtin-baseline": "04a9d8e5212d01ee1dd9478eadd9caade4f8b0d4",
+  "dependencies": [
+    "libsndfile",
+    {
+      "name": "juce",
+      "features": [
+        {
+          "name": "jack",
+          "platform": "linux"
+        }
+      ]
+    },
+    "catch2"
+  ]
+}
